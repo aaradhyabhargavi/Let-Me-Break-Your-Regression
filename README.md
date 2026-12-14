@@ -53,7 +53,7 @@ Each scenario draws 2,000 samples of 200 observations and runs OLS on each one. 
 
 A value near 2 means no first-order autocorrelation, and well below 2 means positive autocorrelation. For 200 observations and two regressors, the 5% bounds are 1.748 and 1.789, and values between them are inconclusive. The test only checks first-order autocorrelation and is not valid with a lagged dependent variable (use Breusch-Godfrey then).
 
-![Sampling Distributions](sampling distributions.png)
+![Sampling Distributions](sampling_distributions.png)
 
 ## What this shows
 - **Heteroskedasticity** leaves the estimate unbiased, but the usual standard errors are far too small, so we are overconfident. HC3 errors repair the inference.
