@@ -1,6 +1,6 @@
 # Let Me Break Your Regression
 
-What actually goes wrong with OLS when something is off? Let's break one thing at a time and find out what happens :)
+What actually goes wrong with OLS when something is off? Let's break one thing at a time and find out what happens :D
 
 ## Requirements
 Before we begin, please install the following packages in Python 3:
